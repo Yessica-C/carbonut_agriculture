@@ -158,7 +158,7 @@ data:extend({
 		name = "carbonut-seed",
 		localised_name = { "item-name.carbonut-seed" },
 		localised_description = { "item-description.carbonut-seed" },
-		icon = "__carbonut_agriculture__/graphics/carbonut-seeds.png",
+		icon = "__carbonut_agriculture-yessica-fork__/graphics/carbonut-seeds.png",
 		subgroup = "agriculture-processes",
 		order = "b[agriculture]-a[carbonut-seed]",
 		plant_result = "ashland-carbonut-tree",
@@ -175,7 +175,7 @@ data:extend({
 	{
 		type = "item",
 		name = "carbonut",
-		icon = "__carbonut_agriculture__/graphics/carbonut.png",
+		icon = "__carbonut_agriculture-yessica-fork__/graphics/carbonut.png",
 		icon_size = 64,
 		subgroup = "agriculture-processes",
 		order = "b[agriculture]-a[carbonut]b",
@@ -195,7 +195,7 @@ data:extend({
 		type = "recipe",
 		name = "carbonut-cracking",
 		icons = {
-			{ icon = "__carbonut_agriculture__/graphics/carbonut.png", icon_size = 64 },
+			{ icon = "__carbonut_agriculture-yessica-fork__/graphics/carbonut.png", icon_size = 64 },
 			{ icon = "__base__/graphics/icons/fluid/steam.png", icon_size = 64, scale = 0.3, shift = { 8, 8 } },
 		},
 		categories = {"crafting-with-fluid", "metallurgy"},
@@ -309,7 +309,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "carbonut-agriculture",
-		icon = "__carbonut_agriculture__/graphics/carbonut-technology.png",
+		icon = "__carbonut_agriculture-yessica-fork__/graphics/carbonut-technology.png",
 		icon_size = 256,
 		effects = {
 			{ type = "unlock-recipe", recipe = "carbonut-sulfuric-acid-reduction" },
